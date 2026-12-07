@@ -10,9 +10,8 @@ class Solution:
         value = 0 
         count = 0 
         while j < n:
-            if (j - i) + 1 == k:
-                if (nums[j] - value)//k >= threshold:
-                    count += 1
+            if (j - i) + 1 == k and (nums[j] - value)//k >= threshold:
+                    count +=1 
             value = nums[i]
             j += 1
             i +=1
